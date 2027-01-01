@@ -13,10 +13,10 @@
   Self-hosted Rust (Axum 0.8) drop-in engine compatible with <code>iplocate.io</code> and <code>observabilitystack/geoip-api</code> (<code>cit-geoip</code>) — zero API keys, <code>10.4 MiB</code> binary, <code>11.9 MB</code> Alpine image.
 </p>
 
-[![Last Commit](https://img.shields.io/github/last-commit/aphelion31/veyra/develop?style=flat-square&logo=github)](https://github.com/aphelion31/veyra/commits/develop)
-[![GitHub Stars](https://img.shields.io/github/stars/aphelion31/veyra?style=flat-square&logo=github)](https://github.com/aphelion31/veyra/stargazers)
-[![GitHub Release](https://img.shields.io/github/v/release/aphelion31/veyra?style=flat-square&logo=github)](https://github.com/aphelion31/veyra/releases/latest)
-[![CI](https://img.shields.io/github/actions/workflow/status/aphelion31/veyra/ci.yml?branch=develop&style=flat-square&logo=githubactions&logoColor=white)](https://github.com/aphelion31/veyra/actions/workflows/ci.yml)
+[![Last Commit](https://img.shields.io/github/last-commit/aphelionhq/veyra/develop?style=flat-square&logo=github)](https://github.com/aphelionhq/veyra/commits/develop)
+[![GitHub Stars](https://img.shields.io/github/stars/aphelionhq/veyra?style=flat-square&logo=github)](https://github.com/aphelionhq/veyra/stargazers)
+[![GitHub Release](https://img.shields.io/github/v/release/aphelionhq/veyra?style=flat-square&logo=github)](https://github.com/aphelionhq/veyra/releases/latest)
+[![CI](https://img.shields.io/github/actions/workflow/status/aphelionhq/veyra/ci.yml?branch=develop&style=flat-square&logo=githubactions&logoColor=white)](https://github.com/aphelionhq/veyra/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4A3B8F?style=flat-square)](LICENSE)
 
 [![Rust + Axum 0.8](https://img.shields.io/badge/backend-Rust%20%2B%20Axum%200.8-4A3B8F?style=flat-square&logo=rust&logoColor=white)](src/http.rs)
@@ -66,7 +66,7 @@ docker compose up -d --build
 
 | Ecosystem | Command | Notes |
 | --- | --- | --- |
-| **Rust (CLI / Server)** | `cargo install --git https://github.com/aphelion31/veyra --tag v1.1.0` | `cargo install veyra` once `CARGO_REGISTRY_TOKEN` publishes to crates.io |
+| **Rust (CLI / Server)** | `cargo install --git https://github.com/aphelionhq/veyra --tag v1.1.0` | `cargo install veyra` once `CARGO_REGISTRY_TOKEN` publishes to crates.io |
 | **Docker (GHCR)** | `docker run -p 8080:8080 ghcr.io/aphelion31/veyra:latest` | Multi-arch `linux/amd64` + `linux/arm64` from [`docker/axum/Dockerfile`](docker/axum/Dockerfile) |
 | **Bun / Node (`bunx` + SDK)** | `bunx @aphelion31/veyra` / `bun add @aphelion31/veyra` | Zero-dep JS/TS client + GitHub Release binary runner in [`sdk/js/`](sdk/js/) |
 | **PHP (Composer)** | `composer require aphelion31/veyra` | Zero-dep PSR-4 `curl` client in [`sdk/php/`](sdk/php/) ([`composer.json`](composer.json)) |
@@ -228,8 +228,8 @@ BASE=http://127.0.0.1:8080 ./tools/smoke.sh
 
 ## Star History
 
-<a href="https://github.com/aphelion31/veyra/stargazers">
-  <img src="docs/images/star-history.svg" alt="aphelion31/veyra cumulative GitHub stars over time" width="800">
+<a href="https://github.com/aphelionhq/veyra/stargazers">
+  <img src="docs/images/star-history.svg" alt="aphelionhq/veyra cumulative GitHub stars over time" width="800">
 </a>
 
 <p><em>Updated automatically by <code>github-actions[bot]</code> via <a href=".github/workflows/update-star-history.yml">update-star-history.yml</a>.</em></p>
