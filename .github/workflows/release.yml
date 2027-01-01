@@ -6,6 +6,7 @@ on:
       - "v*.*.*"
 
 permissions:
+  actions: write
   contents: write
   packages: write
 
@@ -74,6 +75,10 @@ jobs:
         with:
           files: artifacts/*
           generate_release_notes: true
+      # A release made by Actions starts no other workflow, so start the issue comments here.
+      - run: gh workflow run community.yml -R "$GITHUB_REPOSITORY" -f release="$GITHUB_REF_NAME"
+        env:
+          GH_TOKEN: ${{ github.token }}
 
   docker:
     runs-on: ubuntu-latest
@@ -89,7 +94,7 @@ jobs:
       - uses: docker/metadata-action@v5
         id: meta
         with:
-          images: ghcr.io/aphelion31/veyra
+          images: ghcr.io/aphelionhq/veyra
           tags: |
             type=semver,pattern={{version}}
             type=semver,pattern={{major}}.{{minor}}

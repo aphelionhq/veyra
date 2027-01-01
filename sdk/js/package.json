@@ -31,10 +31,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/aphelion31/veyra.git",
+    "url": "https://github.com/aphelionhq/veyra.git",
     "directory": "sdk/js"
   },
-  "homepage": "https://github.com/aphelion31/veyra",
+  "homepage": "https://github.com/aphelionhq/veyra",
   "license": "MIT",
   "engines": {
     "node": ">=18"

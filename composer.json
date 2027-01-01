@@ -3,7 +3,7 @@
   "description": "Veyra — Verify everything behind an address. Zero-dependency PHP client for the self-hosted Veyra IP intelligence engine.",
   "type": "library",
   "license": "MIT",
-  "homepage": "https://github.com/aphelion31/veyra",
+  "homepage": "https://github.com/aphelionhq/veyra",
   "require": {
     "php": ">=8.1",
     "ext-curl": "*",

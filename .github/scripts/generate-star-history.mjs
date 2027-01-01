@@ -8,7 +8,7 @@ const DAY_MS = 86_400_000;
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 function parseArgs(argv) {
-  let repo = "aphelion31/veyra";
+  let repo = "aphelionhq/veyra";
   let output = "docs/images/star-history.svg";
   for (let i = 0; i < argv.length; i += 1) {
     if (argv[i] === "--repo" && argv[i + 1]) {
